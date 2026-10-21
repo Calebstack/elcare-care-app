@@ -1,6 +1,8 @@
 """Temporary cross-check of check-abi-compatibility.mjs extraction logic (node unavailable)."""
 import re, json, os
 
+import utils.transport
+import utils.session
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 
 def find_matching_brace(src, open_idx):
